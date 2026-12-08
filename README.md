@@ -1,4 +1,3 @@
-
 I am an Electronics and Communication Engineering student interested in VLSI and Semiconductor Technology.
 
 Learning Objectives
@@ -20,5 +19,3 @@ Topics Covered
 Goal
 
 To develop technical knowledge and practical skills in VLSI design and semiconductor technology.
-
-VLSI Chapter – Learn. Design. Innovate.
